@@ -1,4 +1,5 @@
 {
-    "cmake.sourceDirectory": "C:/Users/Ideapad Gaming 3/Documents/ChatGPT/Mobile App/windows",
-    "dart.flutterSdkPath": "C:/Users/Ideapad Gaming 3/Documents/flutter"
+    "cmake.sourceDirectory": "/home/ubuntufyp/FYP-Water-Surge/Mobile-App/windows",
+    "dart.flutterSdkPath": "/home/ubuntufyp/flutter",
+    "cmake.ignoreCMakeListsMissing": true
 }
