@@ -1,4 +1,8 @@
 import 'package:material_ui/material_ui.dart';
+import 'live_home_page.dart';
+import 'live_condition_page.dart';
+import 'live_warning_page.dart';
+
 
 void main() => runApp(const AquaPredictApp());
 
@@ -44,9 +48,9 @@ class MainShell extends StatefulWidget {
 class _MainShellState extends State<MainShell> {
   int selected = 0;
   static const pages = [
-    HomePage(),
-    WarningsPage(),
-    ConditionsPage(),
+    LiveHomePage(),
+    LiveWarningsPage(),
+    LiveConditionsPage(),
     MapPage()
   ];
 

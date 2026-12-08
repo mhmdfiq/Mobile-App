@@ -68,6 +68,18 @@
       "languageVersion": "3.13"
     },
     {
+      "name": "http",
+      "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/http-1.6.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.4"
+    },
+    {
+      "name": "http_parser",
+      "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/http_parser-4.1.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.4"
+    },
+    {
       "name": "intl",
       "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/intl-0.20.3",
       "packageUri": "lib/",
@@ -176,6 +188,12 @@
       "languageVersion": "3.11"
     },
     {
+      "name": "typed_data",
+      "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/typed_data-1.4.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.5"
+    },
+    {
       "name": "vector_math",
       "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/vector_math-2.4.3",
       "packageUri": "lib/",
@@ -186,6 +204,12 @@
       "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/vm_service-15.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.5"
+    },
+    {
+      "name": "web",
+      "rootUri": "file:///home/ubuntufyp/.pub-cache/hosted/pub.dev/web-1.1.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.13"
     },
     {
       "name": "aqua_predict",
