@@ -32,6 +32,12 @@
       "languageVersion": "3.4"
     },
     {
+      "name": "csslib",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/csslib-1.0.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.1"
+    },
+    {
       "name": "cupertino_ui",
       "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/cupertino_ui-1.1.7",
       "packageUri": "lib/",
@@ -62,10 +68,64 @@
       "languageVersion": "3.13"
     },
     {
+      "name": "flutter_plugin_android_lifecycle",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
       "name": "flutter_test",
       "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/Documents/flutter/packages/flutter_test",
       "packageUri": "lib/",
       "languageVersion": "3.13"
+    },
+    {
+      "name": "flutter_web_plugins",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/Documents/flutter/packages/flutter_web_plugins",
+      "packageUri": "lib/",
+      "languageVersion": "3.13"
+    },
+    {
+      "name": "google_maps",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/google_maps-8.3.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.4"
+    },
+    {
+      "name": "google_maps_flutter",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/google_maps_flutter-2.20.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.13"
+    },
+    {
+      "name": "google_maps_flutter_android",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/google_maps_flutter_android-2.21.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
+    },
+    {
+      "name": "google_maps_flutter_ios_sdk9",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/google_maps_flutter_ios_sdk9-2.19.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
+    },
+    {
+      "name": "google_maps_flutter_platform_interface",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/google_maps_flutter_platform_interface-2.18.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
+    },
+    {
+      "name": "google_maps_flutter_web",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/google_maps_flutter_web-0.6.5",
+      "packageUri": "lib/",
+      "languageVersion": "3.11"
+    },
+    {
+      "name": "html",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/html-0.15.7",
+      "packageUri": "lib/",
+      "languageVersion": "3.6"
     },
     {
       "name": "http",
@@ -146,6 +206,18 @@
       "languageVersion": "3.4"
     },
     {
+      "name": "plugin_platform_interface",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/plugin_platform_interface-2.1.8",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    },
+    {
+      "name": "sanitize_html",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/sanitize_html-2.2.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.5"
+    },
+    {
       "name": "sky_engine",
       "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/Documents/flutter/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
@@ -168,6 +240,12 @@
       "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/stream_channel-2.1.4",
       "packageUri": "lib/",
       "languageVersion": "3.3"
+    },
+    {
+      "name": "stream_transform",
+      "rootUri": "file:///C:/Users/Ideapad%20Gaming%203/AppData/Local/Pub/Cache/hosted/pub.dev/stream_transform-2.1.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.4"
     },
     {
       "name": "string_scanner",

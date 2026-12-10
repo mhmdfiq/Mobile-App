@@ -12,6 +12,7 @@ dependencies:
 
   http: ^1.6.0
   material_ui: any
+  google_maps_flutter: ^2.20.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -19,3 +20,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - Aqua_Predict_logo.png
+    - assets/logo_parts/01_droplet_body.png
+    - assets/logo_parts/06_water_waves.png
+    - assets/logo_parts/sensor_trend_combined.png
+    - assets/logo_parts/07_wordmark.png

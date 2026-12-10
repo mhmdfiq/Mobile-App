@@ -1,5 +1,6 @@
 {
     "cmake.sourceDirectory": "C:/Users/Ideapad Gaming 3/Documents/ChatGPT/Mobile-App/windows",
     "dart.flutterSdkPath": "C:/Users/Ideapad Gaming 3/Documents/ChatGPT/flutter",
-    "cmake.ignoreCMakeListsMissing": true
+    "cmake.ignoreCMakeListsMissing": true,
+    "java.configuration.updateBuildConfiguration": "interactive"
 }
